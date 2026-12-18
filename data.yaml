@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['head', 'helmet']
+
+roboflow:
+  workspace: image-detection-4din6
+  project: hardhat-rns7b
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/image-detection-4din6/hardhat-rns7b/dataset/2
