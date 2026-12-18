@@ -20,7 +20,7 @@ Put it in the same folder together with the code.
    Applying light domain adaptation by finding optimal thershold parameter defined by the user, also display the MMD distance and change of performance of the new therholding rule.
 6. Evaluation_rule_on_shift.py
 
-To evaluate rule auditing on Rulfe shift where every area should wear helmet. 
+   To evaluate rule auditing on Rulfe shift where every area should wear helmet. 
 
 
 7. Comparison.py
